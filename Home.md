@@ -1,4 +1,4 @@
-# Welcome to the mqttTamBox wiki!
+## Welcome to the mqttTamBox wiki!
 Please use the GitHub Issues function to share feature requests, bugs, documentation gaps or errors, questions and other feedback.
 
 ## What is mqttTamBox?
