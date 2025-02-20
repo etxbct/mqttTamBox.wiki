@@ -1,7 +1,7 @@
-Welcome to the mqttTamBox wiki!
+##Welcome to the mqttTamBox wiki!
 Please use the GitHub Issues function to share feature requests, bugs, documentation gaps or errors, questions and other feedback.
 
-What is mqttTamBox?
+#What is mqttTamBox?
 It's a tool to do TAM (TågAnMälan) between neighboring stations.
 
 TAM Box is used:
